@@ -1,6 +1,6 @@
 # placement-model
 ML model for student placement in University.
-This project aims to analyze and predict student placement outcomes based on academic and skill-related data. Using Linear Regression, we build a model that helps understand the key factors influencing placement success.
+This project aims to analyze and predict student placement outcomes based on academic and skill-related data. Using Logistic Regression, we build a model that helps understand the key factors influencing placement success.
 
 It’s a practical implementation of Machine Learning for real-world education and career datasets, showcasing skills in data analysis, visualization, and predictive modeling.
 
@@ -28,7 +28,7 @@ Used heatmaps, pairplots, and histograms for insight discovery.
 
 Model Building:
 
-Applied Linear Regression to predict placement chances.
+Applied Logistic Regression to predict placement chances.
 
 Split data into training and testing sets.
 
